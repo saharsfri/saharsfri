@@ -23,8 +23,8 @@ My work sits at the intersection of **deep learning for computer vision** and **
 - 🔭 Currently exploring: image segmentation, model evaluation, and end-to-end ML workflows
 - 🌱 Currently learning: *(e.g. MLOps, PyTorch Lightning, advanced SQL, dashboards)*
 - 💬 Ask me about: Python, SQL, data analysis, deep learning
-- 📍 Based in: *(your city / country)*
-- 🤝 Open to: *(full-time roles / internships / collaborations / freelance)*
+- 📍 Based in: *Iran*
+- 🤝 Open to: *full-time roles*
 
 ---
 
